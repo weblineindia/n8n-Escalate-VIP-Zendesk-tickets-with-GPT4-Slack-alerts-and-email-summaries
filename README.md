@@ -1,0 +1,2 @@
+# n8n-Escalate-VIP-Zendesk-tickets-with-GPT4-Slack-alerts-and-email-summaries
+Prioritize your most valuable customers automatically with this **n8n workflow automation**. It detects VIP Zendesk tickets, creates AI-powered summaries, alerts available agents in Slack, and bundles non-VIP tickets into a single email digest. A smart **n8n workflow** for efficient support operations and faster escalations.
